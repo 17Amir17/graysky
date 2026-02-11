@@ -65,5 +65,10 @@
         "appleTeamId": "54BH7CRWVK"
       }
     }
+  },
+  "expo": {
+    "plugins": [
+      "@10play/expo-air"
+    ]
   }
 }
